@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Animation</title>
+
+<style>
+body {
+  margin: 0;
+  background: #111;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+#ui {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#ui .Love_word {
+  position: absolute;
+  color: #ea80b0;
+  font-size: 1.4rem;
+  transform: translateY(-100%) rotateZ(-30deg);
+  text-shadow: 0 0 10px #fff;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+#ui .love_horizontal {
+  animation: horizontal 10s infinite alternate ease-in-out;
+  animation-delay: calc(var(--i) * -300ms);
+}
+
+@keyframes horizontal {
+  from {
+    left: 0%;
+    top: 20%;
+  }
+  to {
+    left: 80%;
+    top: 70%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="ui">
+  <div class="Love_word love_horizontal" style="--i:1;">❤️ Love</div>
+  <div class="Love_word love_horizontal" style="--i:2;">💖 Love</div>
+  <div class="Love_word love_horizontal" style="--i:3;">💕 Love</div>
+  <div class="Love_word love_horizontal" style="--i:4;">💘 Love</div>
+  <div class="Love_word love_horizontal" style="--i:5;">💝 Love</div>
+</div>
+
+</body>
+</html>
